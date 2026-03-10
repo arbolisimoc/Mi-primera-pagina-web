@@ -1,0 +1,66 @@
+h1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+
+}
+
+header h1 {
+    font-size: 50px;
+    background-color: rgba(128,128,128,0.7);
+    padding: 15px 25px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+
+body {
+    background-color: rgb(34, 23, 16);
+}
+
+header {
+    background-image: url("/imagenes/Banda.png");
+    background-size: cover;
+    background-position: center ;
+    height: 200px;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+main{
+    display: flex;
+    gap: 20px;
+}
+
+main h2, p, ol, ul{
+    color: rgb(255, 255, 255);
+}
+
+.Indice{
+    padding:10px;
+    border-radius:10px;
+    background:#00000056;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    flex: 1;
+}
+
+.Contenido{
+    padding:10px;
+    border-radius:10px;
+    background:#00000056;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    flex: 1;
+}
+
+.Curiosidades{
+    padding:10px;
+    border-radius:10px;
+    background:#00000056;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    flex: 1;
+}
